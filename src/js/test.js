@@ -97,16 +97,3 @@ return "null"
 What is type coercion? Give one example where it causes a bug and explain how to prevent it. 
 type coercion means javascript automatically converts value from one type to another based on the math operations. eg : "5" + 2 will give 52 to prevent this we have to convert the type explicitly then perform the operation i.e Number("5") + 2 the Number converts the string into a number so the result will become 5 + 2 = 7
 */
-// Exercise 1: predict, then run.
-function sayHi() {
-  return "Hi";
-} 
-const double = (n) => { n * 2 };  // prediction :
-const triple = (n) => n * 3;  // prediction :
-
-console.log(typeof sayHi);  // prediction :
-console.log(sayHi); // prediction :
-console.log(sayHi()); // prediction :
-console.log(double(5)); // prediction :
-console.log(triple(5)); // prediction :
-console.log(typeof sayHi()); // prediction :
