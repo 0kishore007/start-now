@@ -30,9 +30,9 @@ console.log(typeof y); // My prediction : undefined - cause it search for y valu
 //     const c = "C";
 //   }
 //   console.log(a);   // My prediction : "A".
-// //var respects the fn scope, but it leaks out of the block boundaries like for and if into surrounding fn but not out of the funtion.
-// //var respects the fn scope, but it leaks out of the block boundaries like for and if into surrounding fn but not out of the function.
-// //var respects the fn scope, but it leaks out of the block boundaries like for and if into surrounding fn but not out of the function.  
+//var respects the fn scope, but it leaks out of the block boundaries like for and if into surrounding fn but not out of the funtion.
+//var respects the fn scope, but it leaks out of the block boundaries like for and if into surrounding fn but not out of the function.
+//var respects the fn scope, but it leaks out of the block boundaries like for and if into surrounding fn but not out of the function.  
 //   console.log(typeof b);    // My prediction : undefined - cause let respects the block scope and function scope so we cannot reach b.
 //   console.log(typeof c);    // My prediction : undefined - cause const respects the block scope and function scope so we cannot reach c.
 // }
