@@ -59,6 +59,7 @@ function createAccount(initialBalance) {
         }
     }
 }
+console.log(account.deposit("500"));   // returns "1000500"
 console.log(account.deposit(500));     // returns 1500
 console.log(account.withdraw(200));    // returns 1300
 console.log(account.withdraw(-500));   // returns Invalid Amount
@@ -66,7 +67,7 @@ console.log(account.withdraw(5000));   // returns "Insufficient Balance"
 console.log(account.getBalance());     // returns 1300
 console.log(account.balance);          // undefined (balance must be private!)
 
-// what does account.deposit("500") return? - It returns "1000500"
+// what does account.deposit("500") return? - It returns "1000500" cause if the initial balance is 1000 means the deposit try add 1000 + "500" here the plus operator assumes the 1000 as string and concat so it becomes "1000500".
 
 
 
